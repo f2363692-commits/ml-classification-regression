@@ -1,0 +1,9 @@
+numpy
+pandas>=2.2
+matplotlib
+seaborn
+scikit-learn>=1.5,<1.11
+xgboost
+arabic-reshaper
+python-bidi
+jupyter
